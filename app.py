@@ -10,7 +10,7 @@ import streamlit as st
 from text_utils import clean_text
 
 ROOT = Path(__file__).parent
-MODEL_DIR = ROOT / "models"
+MODEL_DIR = ROOT 
 
 st.set_page_config(page_title="Review Department Classifier", page_icon="🛍️", layout="centered")
 
