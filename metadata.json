@@ -1,0 +1,31 @@
+{
+  "best_model": "Linear SVM",
+  "classes": [
+    "Bottoms",
+    "Dresses",
+    "Intimate",
+    "Jackets",
+    "Tops",
+    "Trend"
+  ],
+  "n_train": 18098,
+  "n_test": 4525,
+  "metrics": {
+    "Accuracy": 0.8466,
+    "Precision (macro)": 0.6734,
+    "Recall (macro)": 0.6198,
+    "F1 (macro)": 0.6363,
+    "Precision (weighted)": 0.8395,
+    "Recall (weighted)": 0.8466,
+    "F1 (weighted)": 0.8378
+  },
+  "per_class_f1": {
+    "Bottoms": 0.8431,
+    "Dresses": 0.8915,
+    "Intimate": 0.524,
+    "Jackets": 0.6786,
+    "Tops": 0.8805,
+    "Trend": 0.0
+  },
+  "dataset_url": "https://www.kaggle.com/datasets/nicapotato/womens-ecommerce-clothing-reviews"
+}
